@@ -1,0 +1,2 @@
+source_table: raw.orders
+destination_table: staging.orders_clean
